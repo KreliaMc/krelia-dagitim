@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-11T21:09:45.632Z",
+  "minecraft": "26.2",
+  "fabricLoader": "0.20.1",
+  "minLauncherVersion": "0.1.0",
+  "server": {
+    "name": "Krelia",
+    "address": "213.146.165.11",
+    "port": 25565
+  },
+  "packs": [
+    {
+      "id": "temel",
+      "name": "Temel paket",
+      "description": "",
+      "required": true,
+      "default": false,
+      "mods": [
+        {
+          "name": "Fabric API",
+          "source": "modrinth",
+          "project": "fabric-api",
+          "version": "0.161.1+26.2",
+          "file": "fabric-api-0.161.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/cSTVVyPF/fabric-api-0.161.1%2B26.2.jar",
+          "sha1": "e9103a5da4ab3848d7b881c19b42ef6750cc6679",
+          "size": 2574576
+        },
+        {
+          "name": "Sodium",
+          "source": "modrinth",
+          "project": "sodium",
+          "version": "mc26.2-0.9.4-fabric",
+          "file": "sodium-fabric-0.9.4+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ptevCkYt/sodium-fabric-0.9.4%2Bmc26.2.jar",
+          "sha1": "194d95478968b87588c45621b9c3ba4e8cadb40b",
+          "size": 1919209
+        },
+        {
+          "name": "Sodium Extra",
+          "source": "modrinth",
+          "project": "sodium-extra",
+          "version": "mc26.2-0.9.6+fabric",
+          "file": "sodium-extra-fabric-0.9.6+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/JLwO95QA/sodium-extra-fabric-0.9.6%2Bmc26.2.jar",
+          "sha1": "b5eaa6f0007473c9fee1c6fad00f7056aed76e98",
+          "size": 502171
+        },
+        {
+          "name": "Reese's Sodium Options",
+          "source": "modrinth",
+          "project": "reeses-sodium-options",
+          "version": "mc26.2-2.2.9+fabric",
+          "file": "reeses-sodium-options-fabric-2.2.9+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/fZ8fhgCc/reeses-sodium-options-fabric-2.2.9%2Bmc26.2.jar",
+          "sha1": "1340f15e6432f66eafe2e00689e3698e76cd83c4",
+          "size": 268482
+        },
+        {
+          "name": "Lithium",
+          "source": "modrinth",
+          "project": "lithium",
+          "version": "mc26.2-0.25.3-fabric",
+          "file": "lithium-fabric-0.25.3+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/f7vZ0VWU/lithium-fabric-0.25.3%2Bmc26.2.jar",
+          "sha1": "435ad0289209bb72195e7a423756a03f5dfa5a9a",
+          "size": 912850
+        },
+        {
+          "name": "LambDynamicLights - Dynamic Lights",
+          "source": "modrinth",
+          "project": "lambdynamiclights",
+          "version": "4.12.5+26.2",
+          "file": "lambdynamiclights-4.12.5+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/mE0BPty8/lambdynamiclights-4.12.5%2B26.2.jar",
+          "sha1": "b929671a2e64c0fe8c125b6186c9b2e8f34500e2",
+          "size": 1344549
+        },
+        {
+          "name": "Zoomify (Zoom)",
+          "source": "modrinth",
+          "project": "zoomify",
+          "version": "2.17.2+mc26.2",
+          "file": "zoomify-2.17.2+mc26.2-universal.jar",
+          "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/2G1MPaaj/zoomify-2.17.2%2Bmc26.2-universal.jar",
+          "sha1": "8e72f0b485593663dfdaddf1979121bf412b54a5",
+          "size": 580148
+        },
+        {
+          "name": "YetAnotherConfigLib (YACL)",
+          "source": "modrinth",
+          "project": "yacl",
+          "version": "3.9.12+26.2-fabric",
+          "file": "yet_another_config_lib_v3-3.9.12+26.2-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/xfGPVxlw/yet_another_config_lib_v3-3.9.12%2B26.2-fabric.jar",
+          "sha1": "d21c64810215fb90fc1c4bfadaff4dff9831a7c6",
+          "size": 1127050
+        },
+        {
+          "name": "Fabric Language Kotlin",
+          "source": "modrinth",
+          "project": "fabric-language-kotlin",
+          "version": "1.14.4+kotlin.2.5.0",
+          "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+          "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+          "size": 8344584
+        },
+        {
+          "name": "Mod Menu",
+          "source": "modrinth",
+          "project": "modmenu",
+          "version": "20.0.5",
+          "file": "modmenu-20.0.5.jar",
+          "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar",
+          "sha1": "969992457c8ab4aeca8fa8a3bff5391c39cc277a",
+          "size": 858928
+        },
+        {
+          "name": "Text Placeholder API",
+          "source": "modrinth",
+          "project": "placeholder-api",
+          "version": "3.1.0-beta.1+26.2",
+          "file": "placeholder-api-3.1.0-beta.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/NDqH16LT/placeholder-api-3.1.0-beta.1%2B26.2.jar",
+          "sha1": "99b57ccc1d4323c4ef71887828dac25ce4ce2103",
+          "size": 254973
+        }
+      ]
+    }
+  ]
+}
